@@ -1,0 +1,45 @@
+# ==============================
+# RideSense - Requirements
+# ==============================
+
+# Data Analysis
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Jupyter
+jupyter
+ipykernel
+notebook
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Statistical Analysis
+scipy
+statsmodels
+
+# Database / MySQL
+SQLAlchemy
+PyMySQL
+
+# Time Series / Forecasting
+# Used later for demand forecasting
+prophet
+
+# Model Saving / Utilities
+joblib
+
+# Excel / Data Files
+openpyxl
+
+# API / Deployment (later stage)
+fastapi
+uvicorn
+
+# Environment Variables
+python-dotenv
