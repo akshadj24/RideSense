@@ -45,25 +45,25 @@ flowchart TD
 
 Provides a high-level view of total bookings, completed rides, completion and cancellation rates, revenue and monthly booking trends.
 
-![Executive Overview](screenshots/Page1.png)
+![Executive Overview](Screenshots/Page1.png)
 
 ### 2. Ride Performance
 
 Explores hourly demand, peak booking hours, ride distance, completion rates and operational performance.
 
-![Ride Performance](screenshots/Page2.png)
+![Ride Performance](Screenshots/Page2.png)
 
 ### 3. Vehicle Performance
 
 Analyzes vehicle-level performance, payment methods, revenue and customer versus driver cancellations.
 
-![Vehicle Performance](screenshots/Page3.png)
+![Vehicle Performance](Screenshots/Page3.png)
 
 ### 4. Trend & Analysis — Demand Forecasting
 
 Visualizes hourly and daily predicted demand, peak demand hours and forecasting model performance.
 
-![Demand Forecasting](screenshots/Page4.png)
+![Demand Forecasting](Screenshots/Page4.png)
 
 ## Key Business Insights
 
